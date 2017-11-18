@@ -4,7 +4,7 @@
 
 **Phần mềm quản lý bán hàng bằng Excel là gì ?**
 
-[Phần mềm quản lý bán hàng bằng Excel ](https://github.com/erpkgk/phan-mem-ban-hang/wiki/Ph%E1%BA%A7n-m%E1%BB%81m-qu%E1%BA%A3n-l%C3%BD-b%C3%A1n-h%C3%A0ng-mi%E1%BB%85n-ph%C3%AD-b%E1%BA%B1ng-excel-c%C3%B3-th%E1%BB%B1c-s%E1%BB%B1-c%C3%B3-%C3%ADch.) là phần mềm giúp các công ty, doanh nghiệp thực hiện các công việc tính toán, ghi chép thông thường một cách dễ dàng. Phần mềm này còn giúp bạn lưu trữ các số liệu, giải những bài toán, đưa ra báo cáo hỗ trợ phân tích với những bảng biểu thông dụng, dễ hiểu cho doanh nghiệp.
+[**Phần mềm quản lý bán hàng bằng Excel** ](https://github.com/erpkgk/phan-mem-ban-hang/wiki/Ph%E1%BA%A7n-m%E1%BB%81m-qu%E1%BA%A3n-l%C3%BD-b%C3%A1n-h%C3%A0ng-mi%E1%BB%85n-ph%C3%AD-b%E1%BA%B1ng-excel-c%C3%B3-th%E1%BB%B1c-s%E1%BB%B1-c%C3%B3-%C3%ADch.) là phần mềm giúp các công ty, doanh nghiệp thực hiện các công việc tính toán, ghi chép thông thường một cách dễ dàng. Phần mềm này còn giúp bạn lưu trữ các số liệu, giải những bài toán, đưa ra báo cáo hỗ trợ phân tích với những bảng biểu thông dụng, dễ hiểu cho doanh nghiệp.
 Phần mềm quản lý bán hàng bằng Excel là một giải pháp vừa đáp ứng được nhu cầu của công ty, doanh nghiệp mà chi phí của loại phần mềm này lại thấp đảm bảo cho công ty, doanh nghiệp phát triển mà không quá lo ngại về chi phí cho nó.
 ![phan mem erp](https://i.imgur.com/SlbBvss.png)
  
@@ -85,8 +85,10 @@ Chọn in-cell dropdown để tại mỗi ô trong cột mã hàng sẽ tự t�
 Vlookup để tìm tên hàng đã đặt trong danh mục
 Iferror để loại bỏ các kết quả #N/A do hàm vlookup trả về vì mã hàng không tồn tại trong danh mục hoặc không tìm thấy giá trị
 + Thành tiền
+Xem thêm: [**phần mềm quản lý bán trên trên android**](https://github.com/erpkgk/phan-mem-ban-hang/wiki/tien-ich-cua-nhung-phan-mem-quan-ly-ban-hang-tren-android)
 
-Như vậy bạn đã xong một File bán hàng bằng Excel.Phần mềm quản lý bán hàng bằng Excel thực sự là rất hữu ích cho các nhà quản trị và doanh nghiệp. Để đem lại sự phát triển cho doanh nghiệp thì các phần mềm ngày càng được cải tiến một cách tốt hơn.
+Như vậy bạn đã xong một File bán hàng bằng Excel.Phần mềm quản lý bán hàng bằng Excel thực sự là rất hữu ích cho các nhà quản 
+trị và doanh nghiệp. Để đem lại sự phát triển cho doanh nghiệp thì các phần mềm ngày càng được cải tiến một cách tốt hơn.
 
 
 
