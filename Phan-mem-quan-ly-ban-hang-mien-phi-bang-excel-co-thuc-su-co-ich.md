@@ -4,7 +4,7 @@
 
 **Phần mềm quản lý bán hàng bằng Excel là gì ?**
 
-[**Phần mềm quản lý bằng excel**](https://github.com/erpkgk/phan-mem-ban-hang/wiki/Phan-mem-quan-ly-ban-hang-mien-phi-bang-excel-co-thuc-su-co-ich)là phần mềm giúp các công ty, doanh nghiệp thực hiện các công việc tính toán, ghi chép thông thường một cách dễ dàng. Phần mềm này còn giúp bạn lưu trữ các số liệu, giải những bài toán, đưa ra báo cáo hỗ trợ phân tích với những bảng biểu thông dụng, dễ hiểu cho doanh nghiệp.
+[**Phần mềm quản lý bằng excel**](https://github.com/erpkgk/phan-mem-ban-hang/wiki/Phan-mem-quan-ly-ban-hang-mien-phi-bang-excel-co-thuc-su-co-ich) là phần mềm giúp các công ty, doanh nghiệp thực hiện các công việc tính toán, ghi chép thông thường một cách dễ dàng. Phần mềm này còn giúp bạn lưu trữ các số liệu, giải những bài toán, đưa ra báo cáo hỗ trợ phân tích với những bảng biểu thông dụng, dễ hiểu cho doanh nghiệp.
 Phần mềm quản lý bán hàng bằng Excel là một giải pháp vừa đáp ứng được nhu cầu của công ty, doanh nghiệp mà chi phí của loại phần mềm này lại thấp đảm bảo cho công ty, doanh nghiệp phát triển mà không quá lo ngại về chi phí cho nó.
 ![phan mem erp](https://i.imgur.com/SlbBvss.png)
  
