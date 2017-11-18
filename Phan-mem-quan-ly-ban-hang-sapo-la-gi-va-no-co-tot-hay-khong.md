@@ -23,6 +23,8 @@ Phần mềm quản lý bán hàng Sapo cung cấp đầy đủ công cụ để
 
 Sapo mang tới cho các chủ shop giải pháp quản lý các chuỗi cửa hàng hiệu quả đó là quản lý kho hàng chính xác, cảnh báo tồn kho kịp thời, quản lý tập trung các kênh bán hàng, kiểm soát nhân viên hiệu quả và kiểm soát luân chuyển hàng hoá giữa các chi nhánh.
 
+Xem thêm: [Phần mềm quản lý bằng excel](https://github.com/erpkgk/phan-mem-ban-hang/wiki/Ph%E1%BA%A7n-m%E1%BB%81m-qu%E1%BA%A3n-l%C3%BD-b%C3%A1n-h%C3%A0ng-mi%E1%BB%85n-ph%C3%AD-b%E1%BA%B1ng-excel-c%C3%B3-th%E1%BB%B1c-s%E1%BB%B1-c%C3%B3-%C3%ADch.)
+
 Phần mềm quản lý bán hàng Sapo kết nối toàn diện các kênh bán hàng Omnichannel, giúp bạn quản lý đơn hàng, khách hàng từ tất cả các kênh Website, Facebook, sàn thương mại điện tử,... ngay trên Sapo. Phần mềm chăm sóc khách hàng tối ưu nhằm mang lại sự hài lòng cho khách khi đến với cửa hàng,công ty, doanh nghiệp, phần mềm lưu trữ các thông tin của khách bao gồm địa chỉ, số điện thoại,họ tên khách hàng, tất cả những giao dịch của khách hàng được lưu lại dạng nhật ký và theo dõi công nợ của khách hàng sau khi có giao dịch.
 Xem thêm: [**Phần mềm quản lý bán hàng Mric**](https://github.com/erpkgk/phan-mem-ban-hang/wiki/Phan-mem-quan-ly-ban-hang-Mric-la-gi,-va-co-tot-khong.)
 
