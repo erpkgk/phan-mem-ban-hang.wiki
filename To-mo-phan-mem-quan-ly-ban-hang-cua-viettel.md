@@ -4,7 +4,7 @@ Viettel là một tập đoàn viễn thông lớn tại Việt Nam có rất nh
 
 **Phần mềm quản lý bán hàng của Viettel là như thế nào ?**
 
-Phần mềm quản lý bán hàng của Viettel là là phần mềm quản lý  cửa hàng / bán hàng bằng mã vạch chuyên nghiệp do Viettel phát triển, giúp cửa hàng bán lẻ quản lý hoàng hóa, doanh thu, chi phí, quảng cáo và chăm sóc khách hàng để gia tăng doanh số.
+[Phần mềm quản lý bán hàng của Viettel](https://github.com/erpkgk/phan-mem-ban-hang/wiki/To-mo-phan-mem-quan-ly-ban-hang-cua-viettel) là là phần mềm quản lý  cửa hàng / bán hàng bằng mã vạch chuyên nghiệp do Viettel phát triển, giúp cửa hàng bán lẻ quản lý hoàng hóa, doanh thu, chi phí, quảng cáo và chăm sóc khách hàng để gia tăng doanh số.
 
 Là phần mềm được phát triển bởi tập đoàn viễn thông Quân Đội Viettel, tập đoàn viễn thông hàng đầu Việt Nam với nhiều năm kinh nghiệm và những chuyên gia số 1 (các phần mềm khác thường được phát triển bởi các công ty nhỏ). Phần mềm bán hàng của Viettel là phần mềm quản lý bán hàng duy nhất tại Việt Nam tích hợp hệ thống chăm sóc khách hàng bằng SMS. “Khách hàng sẽ không nhớ đến bạn nếu bạn không nhớ đến khách hàng”. Ở phần mềm quản lý bán hàng của Viettel giúp khách hàng có thể tiết kiệm chi phí bằng cách tận dụng những phần cứng có sẵn của mình mà có thể vẫn phát huy được hiệu suất tối đa. 
  ![](https://i.imgur.com/liIXZqs.png)
