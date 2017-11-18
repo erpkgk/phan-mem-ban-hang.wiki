@@ -85,6 +85,7 @@ Chọn in-cell dropdown để tại mỗi ô trong cột mã hàng sẽ tự t�
 Vlookup để tìm tên hàng đã đặt trong danh mục
 Iferror để loại bỏ các kết quả #N/A do hàm vlookup trả về vì mã hàng không tồn tại trong danh mục hoặc không tìm thấy giá trị
 + Thành tiền
+
 Xem thêm: [**phần mềm quản lý bán trên trên android**](https://github.com/erpkgk/phan-mem-ban-hang/wiki/tien-ich-cua-nhung-phan-mem-quan-ly-ban-hang-tren-android)
 
 Như vậy bạn đã xong một File bán hàng bằng Excel.Phần mềm quản lý bán hàng bằng Excel thực sự là rất hữu ích cho các nhà quản 
