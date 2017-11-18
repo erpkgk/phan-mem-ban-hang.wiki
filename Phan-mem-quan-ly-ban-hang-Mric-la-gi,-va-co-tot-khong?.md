@@ -5,6 +5,7 @@ Phầm mềm Quản lý bán hàng mRIC là phần mềm ứng dụng hỗ trợ
  ![](https://i.imgur.com/2gvH8wS.png)
 
 **Các ưu điểm phần mềm quản lý bán hàng mRIC:**
+
 • Giao diện đơn giản, dễ sử dụng với ngôn ngữ Tiếng Việt 100% unicode, có hệ thống các phím tắt giúp thực hiện các thao tác nhanh, chính xác, hiệu quả.
 
 • Quản lý bằng mã vạch, thích hợp với mọi loại máy quét mã vạch, máy in mã vạch, mãy in hóa đơn… giúp việc nhập - xuất và kiểm kê hàng hóa nhanh chóng, chính xác.
@@ -43,8 +44,11 @@ Mric-Phần mềm quản lý bán hàng được thiết kế tổng thể cho p
 
 • Quản lý hệ thống: Cấu hình máy in, Quản lý nhân viên, In Barcode, Sao lưu, khôi phục dữ liệu, kết chuyển dữ liệu…
 • Quản lý danh mục: Sản phẩm hàng hóa, khách hàng, nhà cung cấp, đơn vị quy đổi …
+
 • Quản lý chứng từ: Nhập hàng, xuất bán bằng mã vạch, phiếu thu, chi, …
+
 • Quản lý báo cáo: Doanh thu, hàng tồn, công nợ, kết quả kinh doanh, …
+
 • Báo cáo phân tích: Phân tích lợi nhuận, thống kê hàng bán ra, …
 
 Phần mềm quản lý bán hàng mRIC áp dụng rất tốt cho các đơn vị kinh doanh sau:
