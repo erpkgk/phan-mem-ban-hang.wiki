@@ -32,8 +32,11 @@ Quản lý bán hàng của cửa hàng và việc kinh doanh bằng điện tho
 **Ứng dụng giúp doanh nghiệp quản lý, phân tích số liệu kinh doanh, kho dễ dàng, nhanh chóng cho doanh nghiệp ở bất cứ đâu :**
 
 • Xem Doanh thu, Kinh doanh và lợi nhuận.
+
 • Theo dõi, so sánh công việc kinh doanh theo ngày, tuần, tháng hoặc năm.
+
 • Theo dõi được những mặt hàng đang bán chạy, bình thường hoặc chậm.
+
 • Theo dõi tồn kho và áp dụng các bộ lọc để cho bạn kết quả tồn kho hiện tại.
 
 Ở phần mềm này có giao diện đẹp, thân thiện với người sử dụng, có thể xem trực tuyến với thời gian thực tế, có thể dùng trên thiết bị có hệ điều hành iOS và android, cấu hình đơn giản cho phép thống kê số liệu bán hàng và mã hàng bán chạy nhất và điều cuối cùng là nó có đầy đủ các tính năng cần thiết để triển khai kinh doanh với một POS được sắp xếp hợp lý.
