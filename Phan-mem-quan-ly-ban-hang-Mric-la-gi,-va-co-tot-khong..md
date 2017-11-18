@@ -1,6 +1,6 @@
 **Phần mềm quản lý bán hàng MRIC là gì,và có tốt không?**
 
-Phầm mềm Quản lý bán hàng mRIC là phần mềm ứng dụng hỗ trợ trong công tác quản trị bán hàng, công nợ, hàng tồn kho … cho các doanh nghiệp hoạt động kinh doanh trong lĩnh vực thương mại và dịch vụ.
+ [Phần mềm quản lý bán hàng Mric](https://github.com/erpkgk/phan-mem-ban-hang/wiki/Phan-mem-quan-ly-ban-hang-Mric-la-gi,-va-co-tot-khong.) là phần mềm ứng dụng hỗ trợ trong công tác quản trị bán hàng, công nợ, hàng tồn kho … cho các doanh nghiệp hoạt động kinh doanh trong lĩnh vực thương mại và dịch vụ.
 
  ![](https://i.imgur.com/2gvH8wS.png)
 
