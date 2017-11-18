@@ -1,6 +1,6 @@
 **Tiện ích của những phần mềm quản lý bán hàng trên Android**
 
-Mọi người đều biết đến Android là một hệ điều hành mã nguồn mở và là một hệ điều hành dựa trên Linux cho các thiết bị mobile như Smartphone và máy tính bảng. Và [Phần mềm quản lý bán hàng android](https://github.com/erpkgk/phan-mem-ban-hang/wiki/tien-ich-cua-nhung-phan-mem-quan-ly-ban-hang-tren-android) là một bước tiến vượt trội của Android, đem lại nhiều lợi ích cho các công ty, doanh nghiệp.
+Mọi người đều biết đến Android là một hệ điều hành mã nguồn mở và là một hệ điều hành dựa trên Linux cho các thiết bị mobile như Smartphone và máy tính bảng. Và [**Phần mềm quản lý bán hàng android**](https://github.com/erpkgk/phan-mem-ban-hang/wiki/tien-ich-cua-nhung-phan-mem-quan-ly-ban-hang-tren-android) là một bước tiến vượt trội của Android, đem lại nhiều lợi ích cho các công ty, doanh nghiệp.
 
 **Sapo cho Android - Phần mềm quản lý bán hàng trên Android**
 
@@ -47,6 +47,8 @@ Quản lý bán hàng của cửa hàng và việc kinh doanh bằng điện tho
 • Theo dõi được những mặt hàng đang bán chạy, bình thường hoặc chậm.
 
 • Theo dõi tồn kho và áp dụng các bộ lọc để cho bạn kết quả tồn kho hiện tại.
+
+Xem thêm: [**Phần mềm quản lý bán hàng Viettel**](https://github.com/erpkgk/phan-mem-ban-hang/wiki/To-mo-phan-mem-quan-ly-ban-hang-cua-viettel)
 
 Ở phần mềm này có giao diện đẹp, thân thiện với người sử dụng, có thể xem trực tuyến với thời gian thực tế, có thể dùng trên thiết bị có hệ điều hành iOS và android, cấu hình đơn giản cho phép thống kê số liệu bán hàng và mã hàng bán chạy nhất và điều cuối cùng là nó có đầy đủ các tính năng cần thiết để triển khai kinh doanh với một POS được sắp xếp hợp lý.
 
