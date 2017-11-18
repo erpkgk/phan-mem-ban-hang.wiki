@@ -1,6 +1,6 @@
 **Phần mềm quản lý bán hàng Sapo là gì và nó có tốt hay không?**
 
-Để phục vụ, điều khiển các công việc của công ty, doanh nghiệp thì những phần mềm chuyên biệt là vô cùng cần thiết và nó đem lại hiệu quả cao cho công việc. Nói đến các phần mềm chuyên biệt thì chúng ta không khỏi nhắc đến một phần mềm rất nổi tiếng là đem lại hữu ích cao cũng như sự hài lòng của nhân viên cho công việc bán hàng. Đó là [Phần mềm bán hàng sapo](https://github.com/erpkgk/phan-mem-ban-hang/wiki/Phan-mem-quan-ly-ban-hang-sapo-la-gi-va-no-co-tot-hay-khong). Vậy phần mềm quản lý bán hàng Sapo là gì ? Và nó có tốt hay không? Hãy cùng tìm hiểu nhé.
+Để phục vụ, điều khiển các công việc của công ty, doanh nghiệp thì những phần mềm chuyên biệt là vô cùng cần thiết và nó đem lại hiệu quả cao cho công việc. Nói đến các phần mềm chuyên biệt thì chúng ta không khỏi nhắc đến một phần mềm rất nổi tiếng là đem lại hữu ích cao cũng như sự hài lòng của nhân viên cho công việc bán hàng. Đó là [**Phần mềm bán hàng sapo**](https://github.com/erpkgk/phan-mem-ban-hang/wiki/Phan-mem-quan-ly-ban-hang-sapo-la-gi-va-no-co-tot-hay-khong). Vậy phần mềm quản lý bán hàng Sapo là gì ? Và nó có tốt hay không? Hãy cùng tìm hiểu nhé.
 
 **Phần mềm quản lý bán hàng Sapo là gì ?**
 
@@ -24,6 +24,7 @@ Phần mềm quản lý bán hàng Sapo cung cấp đầy đủ công cụ để
 Sapo mang tới cho các chủ shop giải pháp quản lý các chuỗi cửa hàng hiệu quả đó là quản lý kho hàng chính xác, cảnh báo tồn kho kịp thời, quản lý tập trung các kênh bán hàng, kiểm soát nhân viên hiệu quả và kiểm soát luân chuyển hàng hoá giữa các chi nhánh.
 
 Phần mềm quản lý bán hàng Sapo kết nối toàn diện các kênh bán hàng Omnichannel, giúp bạn quản lý đơn hàng, khách hàng từ tất cả các kênh Website, Facebook, sàn thương mại điện tử,... ngay trên Sapo. Phần mềm chăm sóc khách hàng tối ưu nhằm mang lại sự hài lòng cho khách khi đến với cửa hàng,công ty, doanh nghiệp, phần mềm lưu trữ các thông tin của khách bao gồm địa chỉ, số điện thoại,họ tên khách hàng, tất cả những giao dịch của khách hàng được lưu lại dạng nhật ký và theo dõi công nợ của khách hàng sau khi có giao dịch.
+Xem thêm: [**Phần mềm quản lý bán hàng Mric]**(https://github.com/erpkgk/phan-mem-ban-hang/wiki/Phan-mem-quan-ly-ban-hang-Mric-la-gi,-va-co-tot-khong.)
 
 ![](https://i.imgur.com/q9sbZbh.png)
  
