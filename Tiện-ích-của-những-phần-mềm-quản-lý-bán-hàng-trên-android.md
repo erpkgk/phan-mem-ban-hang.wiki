@@ -13,14 +13,23 @@ Sapo là phần mềm quản lý bán hàng đầu tiên tại Việt Nam ứ
 **Một số tính năng chính của phần mềm bán hàng Sapo cho Android:**
 
 • Quản lý bán hàng hiệu quả trên thiết bị di động.
+
 • Quản lý đơn hàng mua của từng nhà cung cấp, từng mặt hàng.
+
 • Theo dõi hàng trả lại nhà cung cấp theo hóa đơn mua hàng.
+
 • Quản lý hạch toán tự động theo danh mục nhập xuất.
+
 • Theo dõi doanh số khách hàng.
+
 • Quản lý chi thu hiệu quả.
+
 • Báo cáo thống kê chi tiết nhập, xuất, tồn.
+
 • Quản lý đơn đặt hàng.
+
 • Hỗ trợ in mã vạch dán lên sản phẩm, hàng hóa của mình.
+
 • Phân quyền hệ thống cho người dùng.
 
 **Phần mềm quản lý bán hàng Loyverse POS trên Android.**
