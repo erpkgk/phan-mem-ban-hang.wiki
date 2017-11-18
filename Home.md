@@ -30,7 +30,7 @@ Và đặc biệt ở phần mềm quản lý bán hàng bằng Excel được k
 
 Cách tạo phần mềm quản lý bán hàng bằng Excel
 
-1.Xây dựng danh mục hàng hóa
+**1.Xây dựng danh mục hàng hóa**
 
 Việc xây dựng danh mục hàng hóa để tối ưu cho công việc, chi tiết như:
 + Thống nhất quy cách, gọi tắt cho một mặt hàng
@@ -51,9 +51,9 @@ Quản lý bán hàng bằng Excel
 Đặt NAME = mahang, CHỌN OK là xong 
 Làm tương tự với phần dữ liệu =DM!$C$6:$F$101 = dmhh
  
-https://i.imgur.com/SlbBvss.png
+![](https://i.imgur.com/SlbBvss.png)
 
-2. Xây dựng form DATA để nhập liệu ban đầu
+**2. Xây dựng form DATA để nhập liệu ban đầu**
 
 Các thông tin, xây dựng các cột lấy dữ liệu. Vì thông tin lên báo cáo cần đến số lượng và giá trị nhập liệu của hàng tồn kho, liên quan đến việc xem lại, check và lưu trữ chứng từ về sau.
 
@@ -69,7 +69,7 @@ Do đó thông tin sẽ bao gồm:
 + Khách hàng
 + Ghi chú
 
-Hướng dẫn cách làm phần nhập liệu – file quản lý bán hàng bằng excel
+**Hướng dẫn cách làm phần nhập liệu – file quản lý bán hàng bằng excel**
 
 Chèn công thức, thao tác tại các vị trí sau:
 
@@ -85,8 +85,8 @@ Chọn in-cell dropdown để tại mỗi ô trong cột mã hàng sẽ tự t�
 Vlookup để tìm tên hàng đã đặt trong danh mục
 Iferror để loại bỏ các kết quả #N/A do hàm vlookup trả về vì mã hàng không tồn tại trong danh mục hoặc không tìm thấy giá trị
 + Thành tiền
-Như vậy bạn đã xong một File bán hàng bằng Excel. 
-Phần mềm quản lý bán hàng bằng Excel thực sự là rất hữu ích cho các nhà quản trị và doanh nghiệp. Để đem lại sự phát triển cho doanh nghiệp thì các phần mềm ngày càng được cải tiến một cách tốt hơn.
+
+Như vậy bạn đã xong một File bán hàng bằng Excel.Phần mềm quản lý bán hàng bằng Excel thực sự là rất hữu ích cho các nhà quản trị và doanh nghiệp. Để đem lại sự phát triển cho doanh nghiệp thì các phần mềm ngày càng được cải tiến một cách tốt hơn.
 
 
 
