@@ -37,6 +37,7 @@
 • Cho phép quản lý việc kinh doanh với nhiều loại ngoại tệ khác nhau.
 
 Mric-Phần mềm quản lý bán hàng được thiết kế tổng thể cho phép tất cả các đơn vị thuộc các ngành khác nhau sử dụng. mRIC được xây dựng theo hướng mở, dễ dàng nâng cấp, mở rộng trong trường hợp khách hàng có nhu cầu thay đổi cho phù hợp với đặc điểm kinh doanh của đơn vị mình.
+
 Xem thêm: [**Phần mềm quản lý bán hàng sapo**](https://github.com/erpkgk/phan-mem-ban-hang/wiki/Phan-mem-quan-ly-ban-hang-sapo-la-gi-va-no-co-tot-hay-khong) 
 
 ![](https://i.imgur.com/IP8gDEc.png)
