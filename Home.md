@@ -1,12 +1,12 @@
-Phần mềm quản lý bán hàng miễn phí bằng excel có thực sự có ích?
+**Phần mềm quản lý bán hàng miễn phí bằng excel có thực sự có ích?**
 
 Ở thời điểm công nghệ phát triển thì những phần mềm bán hàng ngày càng được cải tiến và mang nhiều tính năng hữu ích cho người dùng. Để phục vụ, điều khiển các công việc của công ty, doanh nghiệp thì những phần mềm quản lý bán hàng miễn phí bằng excel là phần mềm cần thiết cho sự phát triển của công ty, doanh nghiệp. Và nó đem lại cho công ty, doanh nghiệp những lợi ích rất thiết thực.
 
-Phần mềm quản lý bán hàng bằng Excel là gì ?
+**Phần mềm quản lý bán hàng bằng Excel là gì ?**
 
 Phần mềm quản lý bán hàng bằng Excel là phần mềm giúp các công ty, doanh nghiệp thực hiện các công việc tính toán, ghi chép thông thường một cách dễ dàng. Phần mềm này còn giúp bạn lưu trữ các số liệu, giải những bài toán, đưa ra báo cáo hỗ trợ phân tích với những bảng biểu thông dụng, dễ hiểu cho doanh nghiệp.
 Phần mềm quản lý bán hàng bằng Excel là một giải pháp vừa đáp ứng được nhu cầu của công ty, doanh nghiệp mà chi phí của loại phần mềm này lại thấp đảm bảo cho công ty, doanh nghiệp phát triển mà không quá lo ngại về chi phí cho nó.
-![](https://imgur.com/gallery/874Mo)
+https://i.imgur.com/SlbBvss.png
  
 Phần mềm bán hàng Excel miễn phí là sự lựa chọn thông minh cho các doanh nghiệp vừa và nhỏ để thúc đẩy sự phát triển của doanh nghiệp đông thời đem lại những lợi ích rất thiết thực cho doanh nghiệp như :
 
@@ -50,7 +50,8 @@ Sang hộp thoại nhỏ hơn, như hình sau:
 Quản lý bán hàng bằng Excel
 Đặt NAME = mahang, CHỌN OK là xong 
 Làm tương tự với phần dữ liệu =DM!$C$6:$F$101 = dmhh
-![](https://imgur.com/gallery/KnBNU) 
+ 
+https://i.imgur.com/SlbBvss.png
 
 2. Xây dựng form DATA để nhập liệu ban đầu
 
