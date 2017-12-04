@@ -30,7 +30,7 @@ Là một phần mềm thu hút các doanh nghiệp vậy những tính năng c�
 
 • Đồng bộ hóa dữ liệu với hệ thống gửi tin nhắn thương hiệu giúp khách hàng chăm sóc khách hàng, quảng bá truyền thông sản phẩm, dịch vụ hiệu quả.
 
-Phần mềm bán hàng của Viettel thực sự đem đến những tiện ích nổi bật cho các doah nghiệp.
+[**Phần mềm quản lý bán hàng**](https://kiuerp.vn/phan-mem-quan-ly-ban-hang) của Viettel thực sự đem đến những tiện ích nổi bật cho các doah nghiệp.
 
 Xem thêm: [**Phần mềm quản lý bán hàng Mric**](https://github.com/erpkgk/phan-mem-ban-hang/wiki/Phan-mem-quan-ly-ban-hang-Mric-la-gi,-va-co-tot-khong.)
 
