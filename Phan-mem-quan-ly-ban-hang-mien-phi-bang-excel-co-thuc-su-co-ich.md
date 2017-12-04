@@ -8,7 +8,7 @@
 Phần mềm quản lý bán hàng bằng Excel là một giải pháp vừa đáp ứng được nhu cầu của công ty, doanh nghiệp mà chi phí của loại phần mềm này lại thấp đảm bảo cho công ty, doanh nghiệp phát triển mà không quá lo ngại về chi phí cho nó.
 ![phan mem erp](https://i.imgur.com/SlbBvss.png)
  
-Phần mềm bán hàng Excel miễn phí là sự lựa chọn thông minh cho các doanh nghiệp vừa và nhỏ để thúc đẩy sự phát triển của doanh nghiệp đông thời đem lại những lợi ích rất thiết thực cho doanh nghiệp như :
+[**Phần mềm quản lý bán  hàng **](https://kiuerp.vn/phan-mem-quan-ly-ban-hang) Excel miễn phí là sự lựa chọn thông minh cho các doanh nghiệp vừa và nhỏ để thúc đẩy sự phát triển của doanh nghiệp đông thời đem lại những lợi ích rất thiết thực cho doanh nghiệp như :
 
 • Cấu trúc bảng tính đơn giản giúp đơn giản quá trình quản lý bán hàng.
 
