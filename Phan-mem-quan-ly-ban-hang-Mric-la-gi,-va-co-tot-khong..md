@@ -35,6 +35,7 @@
 • Cho phép điều chỉnh giá bán cho toàn danh mục sản phẩm.
 
 • Cho phép quản lý việc kinh doanh với nhiều loại ngoại tệ khác nhau.
+Tìm hiểu thêm phần mềm quản lý bán hàng của Kiu ERP: [https://kiuerp.vn/phan-mem-quan-ly-ban-hang](**https://kiuerp.vn/phan-mem-quan-ly-ban-hang**)
 
 Mric-Phần mềm quản lý bán hàng được thiết kế tổng thể cho phép tất cả các đơn vị thuộc các ngành khác nhau sử dụng. mRIC được xây dựng theo hướng mở, dễ dàng nâng cấp, mở rộng trong trường hợp khách hàng có nhu cầu thay đổi cho phù hợp với đặc điểm kinh doanh của đơn vị mình.
 
